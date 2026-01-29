@@ -1,0 +1,33 @@
+div {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(28, 28, 121);
+}
+
+a {
+    position: relative;
+    left: 30%;
+    top: 40%;
+    color: white;
+    border: white 1px solid;
+    border-radius: 50%;
+    padding: 15px 15px 10px 15px;
+    font-size: 30px;
+    transform: rotateZ(0deg);
+    transition: all .3s ease;
+    transform-origin: 50% 50%;
+}
+
+a:hover {
+    background-color: purple;
+}
+
+.bx {
+    transform: rotateZ(0deg);
+    transform-origin: 50% 50%;
+    transition: all .6s ease;
+}
+
+a:hover .bx {
+    transform: rotateZ(360deg);
+}
